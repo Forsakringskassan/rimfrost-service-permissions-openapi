@@ -1,4 +1,4 @@
-openapi: 3.0.3
+openapi: 3.1.0
 info:
   title: Permissions API
   version: 1.0.0
@@ -10,7 +10,7 @@ paths:
       tags: [ PermissionController ]
       operationId: hasSidPermission
       summary: Kontrollera om en användare har SID-behörighet
-      description: Returnerar om användaren, identifierad via angiven id-typ och id-värde, har SID-behörighet.
+      description: Returnerar om användaren, identifierad via `anvandare` (`typId` och `varde`), har SID-behörighet.
       requestBody:
         required: true
         content:
@@ -26,7 +26,7 @@ paths:
                 type: boolean
               example: true
         '400':
-          description: Ogiltig idTyp eller idVarde
+          description: Ogiltig typId eller varde i anvandare
         '404':
           description: Användaren hittades inte
         '500':
@@ -39,14 +39,23 @@ components:
     SidPermissionRequest:
       type: object
       required:
-        - idTyp
-        - idVarde
+        - anvandare
       properties:
-        idTyp:
+        anvandare:
+          $ref: '#/components/schemas/Idtyp'
+          description: Identiteten för den användare vars SID-behörighet kontrolleras
+    Idtyp:
+      type: object
+      properties:
+        typId:
           type: string
-          description: Typ av identifierare som används för att identifiera användaren
-          example: kortnummer
-        idVarde:
+          description: Unikt ID som identifierar vilken typ av värde som anges
+        varde:
           type: string
-          description: Identifierarens värde, t.ex. ett kortnummer
-          example: "123456789"
+          description: ID-värde som identifieras av typ
+      required:
+        - typId
+        - varde
+      example:
+        typId: kortnummer
+        varde: "123456789"
