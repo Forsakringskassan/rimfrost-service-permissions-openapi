@@ -57,5 +57,5 @@ components:
         - typId
         - varde
       example:
-        typId: kortnummer
+        typId: 116759e4-18fd-4209-849c-90abbd257d22
         varde: "123456789"

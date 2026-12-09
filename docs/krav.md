@@ -13,4 +13,4 @@ Identitet (typ + värde) beskrivs med komponenten `Idtyp { typId, varde }` i Rim
 - **IDN-FR-01.3** Beskrivningstexter (description, felmeddelanden) ska använda namnen `typId`/`varde`.
 - **IDN-FR-01.4** Ett kontrakt där `$ref` till `Idtyp` står med syskon-keywords (t.ex. `description`) ska vara OpenAPI 3.1.0, så att `$ref` kan skrivas direkt utan `allOf`-wrapper.
 - **IDN-FR-04.1** `SidPermissionRequest` ska ha det obligatoriska fältet `anvandare` av typen `Idtyp` i stället för `idTyp`/`idVarde`.
-- **IDN-FR-04.2** Kontraktet släpps som en ny major-version (1.0.0) med en CHANGELOG-post som beskriver den brytande ändringen.
+- **IDN-FR-04.2** Kontraktet släpps som en ny major-version (1.0.0) med en CHANGELOG-post som beskriver den brytande ändringen. Version och CHANGELOG skapas av release-workflowen utifrån `feat!`-commiten med `BREAKING CHANGE`, inte för hand.
