@@ -1,3 +1,24 @@
+## 1.0.0 (2026-12-11)
+
+### Breaking changes
+
+-  replace idTyp/idVarde with anvandare Idtyp in SidPermissionRequest (FKPOC-1605) ([f6bbc](https://github.com/Forsakringskassan/rimfrost-service-permissions-openapi/commit/f6bbcf35decc45a) LisaWedin_Ductus)  
+
+### Features
+
+-  replace idTyp/idVarde with anvandare Idtyp in SidPermissionRequest (FKPOC-1605) ([f6bbc](https://github.com/Forsakringskassan/rimfrost-service-permissions-openapi/commit/f6bbcf35decc45a) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1605) ([30fea](https://github.com/Forsakringskassan/rimfrost-service-permissions-openapi/commit/30feabb3273c366) LisaWedin_Ductus)  
+-  **deps**  update jackson monorepo ([1d537](https://github.com/Forsakringskassan/rimfrost-service-permissions-openapi/commit/1d537f72b1ef569) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([ddf66](https://github.com/Forsakringskassan/rimfrost-service-permissions-openapi/commit/ddf66ed809cb79f) renovate[bot])  
+### Other changes
+
+
 ## 0.0.2 (2026-10-28)
 
 ### Bug Fixes
